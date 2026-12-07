@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,7 +34,7 @@
             <div class="flex justify-between items-center bg-slate-900/50 p-3 rounded-lg border border-slate-700/50">
                 <span class="text-slate-400 text-sm">Lokasi Rak Terakhir</span>
                 <span class="bg-slate-800 text-amber-400 text-xs font-bold px-2.5 py-1 rounded border border-amber-400/20">
-                    {{ $latestLog->rak->kode_rak ?? 'RAK-A' }}
+                    {{ $latestLog->rak->kode_rak ?? 'Belum ditempatkan di rak' }}
                 </span>
             </div>
         </div>
